@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF7F0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MathQuest"
+            android:textColor="#3D405B"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/subtitleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Learn math in a soft, fun, and interactive way."
+            android:textColor="#7A6F9B"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/lessonButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Start Lessons"
+            android:textSize="18sp"
+            android:layout_marginTop="35dp"
+            android:backgroundTint="#B8E0D2"
+            android:textColor="#1D3557" />
+
+        <Button
+            android:id="@+id/quizButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Take Quiz"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#A8DADC"
+            android:textColor="#1D3557" />
+
+        <Button
+            android:id="@+id/scoreButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="View Scores"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#F7D6E0"
+            android:textColor="#1D3557" />
+
+        <Button
+            android:id="@+id/settingsButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Settings"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#CDB4DB"
+            android:textColor="#3D405B" />
+
+    </LinearLayout>
+</ScrollView>
